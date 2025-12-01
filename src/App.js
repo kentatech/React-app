@@ -11,6 +11,8 @@ import StudentCard from './components/StudentCard';
 import Counter from './components/Counter';
 import ColorPicker from './components/ColorPicker';
 import Timer from './components/Timer';
+import OnlineStatus from './components/OnlineStatus';
+import Form from './components/Form';
 
 
 
@@ -22,6 +24,9 @@ function App() {
   ];
   return (
     <div className="App">
+      <Form></Form>
+
+      <OnlineStatus></OnlineStatus>
 
       <Timer></Timer>
 
