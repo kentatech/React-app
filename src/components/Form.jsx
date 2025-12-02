@@ -3,6 +3,7 @@ function Form() {
     const [name, setName] = useState('');
     const [email, setEmail] = useState('');
     const [phoneNumber, setPhoneNumber] = useState('');
+    const [isAdult,setIsAdult]=useState(false);
 
     return (
     <>
@@ -22,6 +23,12 @@ function Form() {
         <br />
         <button type="submit">Submit</button>
     </form>
+    <label>
+        <input type="checkbox" checked={isAdult} onChange={(e)=>setIsAdult(e.target.checked)} />
+        I am above 18 years old - Conditional rendering at its best!
+    </label>
+    <h3>{isAdult ? "You are eligible to vote":"You are not eligible to vote"}</h3>
+
     </>
     );
 }

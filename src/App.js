@@ -13,6 +13,9 @@ import ColorPicker from './components/ColorPicker';
 import Timer from './components/Timer';
 import OnlineStatus from './components/OnlineStatus';
 import Form from './components/Form';
+import FormValidation from './components/FormValidation';
+import Posts from './components/Posts';
+import Products from './components/Products';
 
 
 
@@ -24,6 +27,12 @@ function App() {
   ];
   return (
     <div className="App">
+      <Products></Products>
+
+      <Posts></Posts>
+
+      <FormValidation></FormValidation>
+
       <Form></Form>
 
       <OnlineStatus></OnlineStatus>
